@@ -1,0 +1,14 @@
+[project]
+name = "triage-omop-study"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "duckdb==1.4.3",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]

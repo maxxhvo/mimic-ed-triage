@@ -1,0 +1,9 @@
+# local config and credentialed data
+.Renviron
+.venv/
+*.duckdb
+*.duckdb.wal
+data/
+.Rhistory
+.RData
+.Rproj.user/
