@@ -7,3 +7,5 @@ data/
 .Rhistory
 .RData
 .Rproj.user/
+
+results/
